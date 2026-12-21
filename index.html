@@ -428,6 +428,7 @@
         .badge-purple { background: #F3E5F5; color: #7B1FA2; }
         .badge-orange { background: #FFF3E0; color: #E65100; }
         .badge-green { background: #E8F5E9; color: #2E7D32; }
+        .badge-red { background: #FFEBEE; color: #C62828; }
 
         .transit-box {
             background: #F1F4F8;
@@ -486,7 +487,6 @@
             </div>
             <div class="tag-row">
                 <div class="info-pill blue" onclick="openFlightModal()" style="cursor: pointer;" title="點擊檢視機票截圖">✈️ JX1834 11:45 🔍</div>
-                <!-- 拆開後的兩個住宿按鈕：神戶膠囊與京都美宅，分別帶有 Google Maps 連結 -->
                 <a href="https://www.google.com/maps/place/Guest+House+Maya/@34.7079594,135.2167616,18z/data=!3m1!4b1!4m9!3m8!1s0x60008e9a2880ce83:0xaf09af94ba572243!5m2!4m1!1i2!8m2!3d34.7079594!4d135.2167616!16s%2Fg%2F11dz5bqzws?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="info-pill orange">🛏️ 神戶膠囊</a>
                 <a href="https://www.google.com/maps/place/%E4%B8%89%E4%BA%95%E8%8A%B1%E5%9C%92%E9%A3%AF%E5%BA%97%E4%BA%AC%E9%83%BD%E6%96%B0%E7%94%BA+%E5%88%A5%E9%82%B8/@35.0066241,135.7570223,17z/data=!4m9!3m8!1s0x60010884a0b6aaab:0xe0ab467e4a1998fd!5m2!4m1!1i2!8m2!3d35.0066241!4d135.7570223!16s%2Fg%2F11b5vsrjs2?entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="info-pill orange">🏠 京都美宅</a>
             </div>
@@ -544,7 +544,7 @@
             </div>
         </div>
 
-        <!-- DAY 1 行程卡片（放在網頁最下方） -->
+        <!-- DAY 1 行程卡片 -->
         <div class="schedule-card">
             <div class="schedule-header">
                 <div class="day-title-row">
@@ -557,7 +557,6 @@
             </div>
 
             <div class="schedule-body">
-                <!-- 1. 神戶牛丼 -->
                 <div class="schedule-row">
                     <div class="time-pill-box">13:30-<br>14:30</div>
                     <div class="event-content">
@@ -573,7 +572,6 @@
                     </div>
                 </div>
 
-                <!-- 2. 飯店 Check in -->
                 <div class="schedule-row">
                     <div class="time-pill-box">14:30-<br>15:00</div>
                     <div class="event-content">
@@ -581,12 +579,11 @@
                             <span class="event-title">神戶膠囊 (Guest House Maya) Check-in</span>
                             <span class="mini-badge badge-blue">住宿辦理</span>
                         </div>
-                        <div class="event-desc">14:30 抵達辦理 check in（15:00 Check in & place luggage）。</div>
+                        <div class="event-desc">14:30 抵達辦理 check in（15:00 Check in &amp; place luggage）。</div>
                         <a href="https://www.google.com/maps/place/Guest+House+Maya/@34.7079594,135.2167616,18z/data=!3m1!4b1!4m9!3m8!1s0x60008e9a2880ce83:0xaf09af94ba572243!5m2!4m1!1i2!8m2!3d34.7079594!4d135.2167616!16s%2Fg%2F11dz5bqzws?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="nav-pill-btn">📍 Guest House Maya 地圖導航</a>
                     </div>
                 </div>
 
-                <!-- 3. 生田神社 -->
                 <div class="schedule-row">
                     <div class="time-pill-box">15:30</div>
                     <div class="event-content">
@@ -599,7 +596,6 @@
                     </div>
                 </div>
 
-                <!-- 4. cafe & bar anthem -->
                 <div class="schedule-row">
                     <div class="time-pill-box">16:00</div>
                     <div class="event-content">
@@ -607,12 +603,11 @@
                             <span class="event-title">cafe &amp; bar anthem</span>
                             <span class="mini-badge badge-purple">下午茶</span>
                         </div>
-                        <div class="event-desc">品嚐招牌「紗布起司蛋糕」，享受悠閒午後咖啡時光。</div>
+                        <div class="event-desc">招牌「紗布起司蛋糕」，搭配咖啡小酌。</div>
                         <a href="https://www.google.com/maps/search/?api=1&query=cafe+%26+bar+anthem+Kobe" target="_blank" class="nav-pill-btn">📍 cafe &amp; bar anthem 地圖導航</a>
                     </div>
                 </div>
 
-                <!-- 5. 美利堅公園 -->
                 <div class="schedule-row">
                     <div class="time-pill-box">17:00</div>
                     <div class="event-content">
@@ -620,12 +615,11 @@
                             <span class="event-title">美利堅公園</span>
                             <span class="mini-badge badge-blue">海港散步</span>
                         </div>
-                        <div class="event-desc">美利堅公園欣賞神戶港灣與點燈夜景</div>
+                        <div class="event-desc">美利堅公園欣賞神戶港灣與點燈夜景。</div>
                         <a href="https://www.google.com/maps/search/?api=1&query=美利堅公園" target="_blank" class="nav-pill-btn">📍 美利堅公園 地圖導航</a>
                     </div>
                 </div>
 
-                <!-- 6. 晚餐：鰻魚飯 & 拉麵 -->
                 <div class="schedule-row">
                     <div class="time-pill-box">18:30</div>
                     <div class="event-content">
@@ -641,6 +635,281 @@
                             <a href="https://www.google.com/maps/search/?api=1&query=Unagi+Kawada+Sannomiya" target="_blank" class="nav-pill-btn">📍 鰻魚飯 地圖導航</a>
                             <a href="https://www.google.com/maps/search/?api=1&query=Gashoken+Sannomiya" target="_blank" class="nav-pill-btn">📍 拉麵 Gashoken 地圖導航</a>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 2 行程卡片 -->
+        <div class="schedule-card">
+            <div class="schedule-header">
+                <div class="day-title-row">
+                    <span class="day-pill">DAY 2</span>
+                    <span class="date-text">12/5 (六)</span>
+                </div>
+                <div class="route-summary-pill">
+                    姬路城 ➔ 姬路午餐 ➔ 拿行李移動京都 ➔ nanaya抹茶冰 ➔ 抹茶茶道 ➔ 葵洛晚餐 ➔ 永觀堂夜楓
+                </div>
+            </div>
+
+            <div class="schedule-body">
+                <div class="schedule-row">
+                    <div class="time-pill-box">09:30</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">姬路城 (Himeji Castle)</span>
+                            <span class="mini-badge badge-green">世界遺產</span>
+                        </div>
+                        <div class="event-desc">早上 09:30 抵達日本第一名城「白鷺城」，欣賞潔白雄偉的天守閣與城郭庭園。</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=姬路城" target="_blank" class="nav-pill-btn">📍 姬路城 地圖導航</a>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">12:00</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">姬路城周邊午餐</span>
+                            <span class="mini-badge badge-orange">隨性午餐</span>
+                        </div>
+                        <div class="event-desc">中午於姬路城或姬路站周邊自由覓食（例如播州穴子飯、姬路關東煮或在地定食）。</div>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">下午</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">回 Guest House Maya 退房拿行李</span>
+                            <span class="mini-badge badge-blue">退房移動</span>
+                        </div>
+                        <div class="transit-box">
+                            🚆 <strong>移動至京都：</strong> 領取行李後搭車前往京都，預計 <strong>15:30 抵達京都車站</strong>。
+                        </div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                            <a href="https://www.google.com/maps/place/Guest+House+Maya/@34.7079594,135.2167616,18z/data=!3m1!4b1!4m9!3m8!1s0x60008e9a2880ce83:0xaf09af94ba572243!5m2!4m1!1i2!8m2!3d34.7079594!4d135.2167616!16s%2Fg%2F11dz5bqzws?entry=ttu&g_ep=EgoyMDI2MTEwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="nav-pill-btn">📍 Guest House Maya</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=京都車站" target="_blank" class="nav-pill-btn">📍 京都車站 地圖導航</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">15:30-<br>16:30</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">nanaya Kyoto (抹茶冰淇淋)</span>
+                            <span class="mini-badge badge-purple">人氣甜點</span>
+                        </div>
+                        <div class="event-desc">品嚐號稱「世界最濃」的七個濃度等級抹茶義式冰淇淋，選購伴手禮。</div>
+                        <a href="https://www.google.com/maps/place/kyoto+nanaya/data=!4m2!3m1!1s0x60010891b301d237:0x2f8275083e7db260?sa=X&ved=1t:242&ictx=111" target="_blank" class="nav-pill-btn">📍 kyoto nanaya 地圖導航</a>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">17:00</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">體驗抹茶茶道</span>
+                            <span class="mini-badge badge-green">文化體驗</span>
+                        </div>
+                        <div class="event-desc">沈浸式體驗日本傳統茶道禮儀與手刷抹茶的靜謐時刻。</div>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">晚上</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">京都-葵洛 ＆ 永觀堂夜楓</span>
+                            <span class="mini-badge badge-red">楓葉名所</span>
+                        </div>
+                        <div class="event-desc">
+                            1. <strong>晚餐：</strong> 京都-葵洛享用美味晚餐。<br>
+                            2. <strong>永觀堂（禪林寺）：</strong> 素有「秋日紅葉永觀堂」美譽，欣賞夢幻的夜間點燈楓景。
+                        </div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                            <a href="https://www.google.com/maps/search/?api=1&query=京都+葵洛" target="_blank" class="nav-pill-btn">📍 京都-葵洛 地圖導航</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=永觀堂" target="_blank" class="nav-pill-btn">📍 永觀堂 地圖導航</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 3 行程卡片 -->
+        <div class="schedule-card">
+            <div class="schedule-header">
+                <div class="day-title-row">
+                    <span class="day-pill">DAY 3</span>
+                    <span class="date-text">12/6 (日)</span>
+                </div>
+                <div class="route-summary-pill">
+                    鴨川散步 &amp; 錦市場早午餐 ➔ 北野天滿宮賞楓 ➔ 東寺夜楓
+                </div>
+            </div>
+
+            <div class="schedule-body">
+                <div class="schedule-row">
+                    <div class="time-pill-box">上午<br>(推薦)</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">錦市場早午餐 ＆ 鴨川散步</span>
+                            <span class="mini-badge badge-purple">自由推薦</span>
+                        </div>
+                        <div class="event-desc">
+                            早上沒特別排行程，建議先睡飽再從容出門！<br>
+                            1. <strong>錦市場：</strong> 逛逛「京都的廚房」，吃豆乳甜甜圈、玉子燒或海鮮小串。<br>
+                            2. <strong>鴨川三角洲 / 四條大橋：</strong> 買杯咖啡在鴨川河畔散步發呆，享受京都慢步調。
+                        </div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                            <a href="https://www.google.com/maps/search/?api=1&query=錦市場" target="_blank" class="nav-pill-btn">📍 錦市場 地圖導航</a>
+                            <a href="https://www.google.com/maps/search/?api=1&query=鴨川" target="_blank" class="nav-pill-btn">📍 鴨川 地圖導航</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">下午</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">北野天滿宮 賞楓</span>
+                            <span class="mini-badge badge-red">楓葉名所</span>
+                        </div>
+                        <div class="event-desc">走訪史蹟「御土居紅葉苑」，沿著紙屋川欣賞滿山紅黃交織的楓林與朱紅鶯橋。</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=北野天滿宮" target="_blank" class="nav-pill-btn">📍 北野天滿宮 地圖導航</a>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">晚上</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">東寺 (教王護國寺) 夜楓</span>
+                            <span class="mini-badge badge-red">夜間點燈</span>
+                        </div>
+                        <div class="event-desc">欣賞五重塔倒映在瓢簞池上的經典夜間紅葉倒影，氣勢壯麗又靜謐。</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=東寺" target="_blank" class="nav-pill-btn">📍 東寺 地圖導航</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 4 行程卡片 -->
+        <div class="schedule-card">
+            <div class="schedule-header">
+                <div class="day-title-row">
+                    <span class="day-pill">DAY 4</span>
+                    <span class="date-text">12/7 (一)</span>
+                </div>
+                <div class="route-summary-pill">
+                    琉璃光院 ➔ 金閣寺蕎麥麵 ➔ 金閣寺 ➔ 本願寺銀杏 ➔ 晚餐兩連發（精選 &amp; 柚子元）
+                </div>
+            </div>
+
+            <div class="schedule-body">
+                <div class="schedule-row">
+                    <div class="time-pill-box">早上</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">琉璃光院</span>
+                            <span class="mini-badge badge-red">絕美秘境</span>
+                        </div>
+                        <div class="event-desc">欣賞書院二樓黑漆長桌倒映出的滿園楓紅，秋季最夢幻的京都風景。</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=琉璃光院" target="_blank" class="nav-pill-btn">📍 琉璃光院 地圖導航</a>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">中午</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">金閣寺旁 蕎麥麵</span>
+                            <span class="mini-badge badge-orange">在地午餐</span>
+                        </div>
+                        <div class="event-desc">於金閣寺附近享用熱呼呼的日式手工蕎麥麵，暖胃又清爽。</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=金閣寺+蕎麥麵" target="_blank" class="nav-pill-btn">📍 金閣寺周邊蕎麥麵</a>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">下午</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">金閣寺 (鹿苑寺)</span>
+                            <span class="mini-badge badge-green">經典地標</span>
+                        </div>
+                        <div class="event-desc">欣賞金碧輝煌的舍利殿倒映於鏡湖池的經典畫面，沿著庭園步道慢逛。</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=金閣寺" target="_blank" class="nav-pill-btn">📍 金閣寺 地圖導航</a>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">傍晚</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">西本願寺 賞銀杏</span>
+                            <span class="mini-badge badge-orange">金色銀杏</span>
+                        </div>
+                        <div class="event-desc">金閣寺行程結束後前往本願寺，欣賞百年巨型逆生銀杏染黃寺廟的壯觀景象。</div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=西本願寺" target="_blank" class="nav-pill-btn">📍 本願寺 地圖導航</a>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">晚上</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">晚餐巡禮：精選晚餐 ＆ 柚子元</span>
+                            <span class="mini-badge badge-orange">晚餐安排</span>
+                        </div>
+                        <div class="event-desc">
+                            1. <strong>第一攤晚餐：</strong> 點下方導航按鈕前往。<br>
+                            2. <strong>第二攤 柚子元：</strong> 位於先斗町的人氣柚子鍋與特色料理！
+                        </div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                            <a href="https://maps.app.goo.gl/bs8L4MjPaSmqbQNP7" target="_blank" class="nav-pill-btn">📍 晚餐 (第一攤) 地圖導航</a>
+                            <a href="https://www.google.com/maps/place/%E6%9F%9A%E5%AD%90%E5%85%83/@35.0049555,135.7683422,17z/data=!3m1!4b1!4m6!3m5!1s0x600108eacc8b7e51:0xe07c9630134ffb57!8m2!3d35.0049511!4d135.7709171!16s%2Fg%2F1th0y7jq?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="nav-pill-btn">📍 柚子元 地圖導航</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 5 行程卡片 -->
+        <div class="schedule-card">
+            <div class="schedule-header">
+                <div class="day-title-row">
+                    <span class="day-pill">DAY 5</span>
+                    <span class="date-text">12/8 (二)</span>
+                </div>
+                <div class="route-summary-pill">
+                    07:30 出門 ➔ 10:00 抵達關西機場 ➔ 12:20 搭機返台
+                </div>
+            </div>
+
+            <div class="schedule-body">
+                <div class="schedule-row">
+                    <div class="time-pill-box">07:30-<br>10:00</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">退房出門 ➔ 前往大阪關西機場 (KIX)</span>
+                            <span class="mini-badge badge-blue">機場交通</span>
+                        </div>
+                        <div class="transit-box">
+                            🚆 <strong>時間提醒：</strong> 07:30 準時從飯店出發，預計約 10:00 抵達機場辦理報到與行李托運。
+                        </div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=關西國際機場" target="_blank" class="nav-pill-btn">📍 關西國際機場 地圖導航</a>
+                    </div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="time-pill-box">12:20</div>
+                    <div class="event-content">
+                        <div class="event-title-row">
+                            <span class="event-title">搭機返台</span>
+                            <span class="mini-badge badge-purple">滿載而歸</span>
+                        </div>
+                        <div class="event-desc">12:20 班機起飛，帶著滿滿的神戶與京都楓葉回憶平安回家！</div>
                     </div>
                 </div>
             </div>
